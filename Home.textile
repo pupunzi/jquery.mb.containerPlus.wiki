@@ -130,9 +130,6 @@ To change the dimension of the container.
   * w: the width of the container.
   * h: the height of the container.
 
-<b> jQuery.fn.mb_fullscreen()</b><br>
-To set the container to a full screen mode.
-
 <b> jQuery.fn.mb_centerOnWindow(anim)</b><br>
 To center the container on the window.
   * anim: boolean if you want to animate the event or not.
