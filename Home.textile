@@ -110,7 +110,7 @@ To change the content of the container via Ajax on the fly<br>
   * url: the path of the ajax page.
   * data: the params to pass on the request.
 
-<b>jQuery.fn.mb_BringToFront() </b><br>
+<b>jQuery.fn.mb_bringToFront() </b><br>
 To get the higher z-index for the container.
 
 <b>jQuery.fn.mb_toggle()</b><br>
