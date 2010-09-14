@@ -32,16 +32,8 @@ h2. JS call:
 h2. HTML constructor:
 
 <pre><code>
-  <div class="containerPlus draggable resizable {buttons:'m,c,i', icon:'browser.png', skin:'white', width:'500',iconized:'true', dock:'dock', grid:100, rememberMe:true}" style="top:100px;left:400px">
-    <div class="no"><div class="ne"><div class="n">[title]</div></div>
-      <div class="o"><div class="e"><div class="c">
-        <div class="mbcontainercontent">
+  <div class="containerPlus draggable resizable {buttons:'m,c,i', icon:'browser.png', skin:'white', width:'500',iconized:'true', dock:'dock', grid:100, rememberMe:true, title:'My container title'}" style="top:100px;left:400px">
           [your contenet]
-      </div></div></div>
-      <div >
-        <div class="so"><div class="se"><div class="s"> </div></div></div>
-      </div>
-    </div>
   </div>
 </code></pre>
 
@@ -77,7 +69,6 @@ or
 <b>to set it draggable:</b> add "draggable" as className.<br>
 <b>to set it resizable:</b> add "resizable" as className.<br>
 
-
   * <b>content</b>:the url of the content to be call via Ajax once the container is initialized;
   * <b>buttons</b>:"m"= minimize "c"= close "i"= iconize. Add 1 or more comma separated;
   * <b>icon</b>: the name of the top-left icon of the container;
@@ -91,7 +82,7 @@ or
   * <b>gridx</b>: a number rapresenting the x grid if draggable;
   * <b>gridy</b>: a number rapresenting the y grid if draggable;
   * <b>rememberMe</b>: a boolean. this param tells the component either to set cookies for this container or not;
-
+  * <b>title</b>: the title of the container;
 
 h2. methods:
 
