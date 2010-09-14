@@ -54,7 +54,7 @@ Those are the general attribute for all the containers you are initializing with
   * <b>collapseEffect</b>:"slide", (string) <i>"slide" or "fade" the effect to use while minimizing</i>
   * <b>mantainOnWindow</b>:true (boolean) <i>define if the container should stay inside the screen view</i>
   * <b>effectDuration</b>:300 (int) <i>time in milliseconds for the effect</i>
-  * <b>zIndexContext</b>:'auto' (string) <i>you can pass also a CLASS attribute to set wich element should be afected by the bring to front function</i>
+  * <b>zIndexContext</b>:'auto' (string) <i>'auto' means the container will have the highest z-index once active; you can pass also a CLASS attribute to set wich element should be affected by the bringToFfront function</i>
 
   <i>each of the above functions accepts event and object ( function (e,o){} )</i>
 
