@@ -42,7 +42,7 @@ h2. Parameters:
 Those are the general attribute for all the containers you are initializing with a single call:
   * <b>containment</b>:"document", (string) <i>the container containment once dragged;</i> can be any jQuery DOM Element
   * <b>elementsPath</b>:"elements/", (string) <i>the path where the container looks for icons</i>
-
+  * <b>onCreate</b>:function(){}, (function) <i>fired once the container is initialized</i>
   * <b>onCollapse</b>:function(){}, (function) <i>fired on container collapse event</i>
   * <b>onIconize</b>:function(){}, (function) <i>fired on container iconize event</i>
   * <b>onClose</b>: function(){}, (function) <i>fired on container close event</i>
