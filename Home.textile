@@ -5,7 +5,7 @@ h1. jquery.mb.containerPlus 2.4.8
 This is a jQuery component to build a window interface for your webpages.
 
 h3. go to "Demo page":http://www.open-lab.com/mb.ideas/index.html#mbContainerPlus
-go to "blog page":http://pupunzi.wordpress.com/2009/02/01/mbcontainersplus
+go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-containerplus/
 
 h2. Dependencies:
 
