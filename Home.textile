@@ -1,4 +1,4 @@
-h1. jquery.mb.containerPlus 2.4.8
+h1. jquery.mb.containerPlus 2.5.0
 
 !http://pupunzi.com/gitHub/mb.containerPlus.png(mb.containerPlus)!
 
