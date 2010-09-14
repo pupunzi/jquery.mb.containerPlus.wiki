@@ -65,7 +65,7 @@ Those are the general attribute for all the containers you are initializing with
 To add custom behaviours to each container either you can set params as attributes to the DIV tag or (using jQuery.metadata.js) add params in the class attribute as JSON:
 
 <pre><code>
-<div class="containerPlus draggable resizable" buttons:'m,c,i', icon='browser.png'  skin='white' width='500' iconized='true'  dock='dock'  grid=100 style="top:100px;left:400px">
+<div class="containerPlus draggable resizable" buttons='m,c,i'  icon='browser.png'  skin='white' width='500' iconized='true'  dock='dock'  grid=100 style="top:100px;left:400px">
 </code></pre>
 
 or
