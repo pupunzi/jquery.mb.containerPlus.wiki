@@ -20,6 +20,7 @@ h2. JS call:
       $(".containerPlus").buildContainers({
         containment:"document",
         elementsPath:"elements/",
+        onCreate:function(o){},
         onResize:function(o){},
         onClose:function(o){},
         onCollapse:function(o){},
@@ -33,7 +34,7 @@ h2. HTML constructor:
 
 <pre><code>
   <div class="containerPlus draggable resizable {buttons:'m,c,i', icon:'browser.png', skin:'white', width:'500',iconized:'true', dock:'dock', grid:100, rememberMe:true, title:'My container title'}" style="top:100px;left:400px">
-          [your contenet]
+          *[your contenet]*
   </div>
 </code></pre>
 
