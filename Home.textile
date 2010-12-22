@@ -1,6 +1,6 @@
 h1. jquery.mb.containerPlus 2.5.0
 
-!http://pupunzi.com/gitHub/mb.containerPlus.png(mb.containerPlus)!
+!http://dl.dropbox.com/u/1976976/gitHub//mb.containerPlus.png(mb.containerPlus)!
 
 This is a jQuery component to build a window interface for your webpages.
 
