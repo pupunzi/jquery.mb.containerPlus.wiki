@@ -14,7 +14,7 @@ h2. Dependencies:
   * ui.resizable.js
   * *optional*: jquery.metadata.js
 
-h2. JS call:
+h2. JS call: 
 
 <pre><code>
       $(".containerPlus").buildContainers({
