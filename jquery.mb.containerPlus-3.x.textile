@@ -1,0 +1,75 @@
+h2. Soon documentation
+
+!http://dl.dropbox.com/u/1976976/gitHub//mb.containerPlus3.jpg(mb.containerPlus)!
+
+h3. go to "Demo page":http://pupunzi.com/mb.components/mb.containerPlus/demo/demo.html
+go to "blog page":http://pupunzi.open-lab.com/mb-jquery-components/mb-containerplus/
+
+h2. Dependencies:
+
+  * ui.core.js
+  * ui.draggable.js
+  * ui.resizable.js
+
+h2. JS call: 
+
+<pre><code>
+     $(".container").containerize();
+</code></pre>
+
+h2. HTML constructor:
+
+<pre><code>
+<div id="cont1" class="container" style=" top:130px; left: 300px; height: auto" data-icon="css/icons/browser.png" data-drag= data-resize=true  data-dock="dock" data-collapse=true data-close=true data-containment="document" data-modal=true data-buttons="fullscreen,close">
+        <h2>[title]</h2>
+        <p>[content]</p>
+    </div>
+</code></pre>
+
+h2. Parameters:
+
+Those are the general attribute for all the containers you are initializing with a single call:
+  * <b>containment</b>:"document", (string) <i>the container containment once dragged;</i> can be any jQuery DOM Element
+  * <b>mantainOnWindow</b>:true (boolean) <i>define if the container should stay inside the screen view</i>
+  * <b>effectDuration</b>:300 (int) <i>time in milliseconds for the effect</i>
+  * <b>zIndexContext</b>:'auto' (string) <i>'auto' means the container will have the highest z-index once active; you can pass also a CLASS attribute to set wich element should be affected by the bringToFfront function</i>
+
+<b>Callbacks:</b>
+
+  * <b>onLoad</b>:function(o){}, (function) <i>fired once the container is initialized</i>
+  * <b>onCollapse</b>:function(o){}, (function) <i>fired on container collapse event</i>
+  * <b>onBeforeIconize</b>:function(o){}, (function) <i>fired just before the container iconize event</i>
+  * <b>onIconize</b>:function(o){}, (function) <i>fired on container iconize event</i>
+  * <b>onClose</b>: function(o){}, (function) <i>fired on container close event</i>
+  * <b>onBeforeClose</b>: function(o){}, (function) <i>fired before the container close event</i>
+  * <b>onResize</b>: function(o,w,h){}, (function) <i>fired on container resize event</i>
+  * <b>onDrag</b>: function(o,x,y){}, (function) <i>fired on container drag event</i>
+  * <b>onRestore</b>:function(o){}, (function) <i>fired on container restore event</i>
+  * <b>onFullScreen</b>:function(o){}, (function) <i>fired on container fullscreen event</i>
+
+  <i>o: the container object</i> - <i>w: the container width</i> - <i>h: the container height</i> - <i>x: the container left position</i> - <i>y: the container top position</i>
+
+h2. Configure each container:
+
+You can configure each container by adding <b>custom attributes</b> to the HTML constructor.
+The custom attributes can belong to behavior defined as methods or they can describe a property of the container. 
+
+<b>Built in custom attributes:</b>
+
+* <b>data-icon</b>: (string) the path to the icon.
+* <b>data-skin</b>: (string) the name of the skin for this container (available: black); if not set it get the default white skin.
+* <b>data-drag</b>: (boolean) define if the container is draggable or not.
+* <b>data-resize</b>: (boolean) define if the container is resizable or not.
+* <b>data-dock</b>: (string) the ID of the dock for this container.
+* <b>data-collapse</b>: (boolean) define if the container is collapsable or not.
+* <b>data-close</b>: (boolean) define if the container is closed or not (the container will be drawn but not shown).
+* <b>data-containment</b>: (string) the DOM element that constrain the container.
+* <b>data-modal</b>: (boolean) define if the container is modal or not.
+* <b>data-buttons</b>: (string) a comma separated list of buttons name (available: fullscreen,dock,close).
+* <b>data-rememberme</b>: (boolean) define if the container state should be stored with cookies or not.
+* <b>data-draggrid</b>: (numbers) it accepts two value separated by comma for the x and y grid (ex: 100,100) for dragging.
+* <b>data-resizegrid</b>: (numbers) it accepts two value separated by comma for the x and y grid (ex: 100,100) for resizing.
+
+h2. Add new methods:
+
+You can easily add new behavior by adding new behavior to the component using the <b>$.containerize.addMethod(name, fn)</b> method.
