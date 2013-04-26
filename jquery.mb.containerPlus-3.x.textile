@@ -72,4 +72,27 @@ h2. Add new methods:
 
 You can easily add new behavior by adding new behavior to the component using the <b>$.containerize.addMethod(name, fn)</b> method.
 
+
+h2. Events:
+
+Each container triggers events for any changes; 
+here is the list of available events:
+
+* ready
+* drag
+* dragged
+* resize
+* resized
+* closed
+* opened
+* iconized
+* restored
+* centeredOnWindow
+* collapsed
+
+You can add behaviors on all of that events for each container as follow:
+
+$([the_container_ID]).on("[one_of_the_above_event]", function(){ //your code here });
+
+
 h2. to be continued...
