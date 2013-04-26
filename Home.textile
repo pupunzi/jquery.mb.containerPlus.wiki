@@ -1,3 +1,5 @@
+h3. This is a useful plug in to build full featured and fully skinnable containers. The container can be set to draggable, resizable, collapsable and minimizable.
+
 h2. "jquery.mb.containerPlus 2.x":https://github.com/pupunzi/jquery.mb.containerPlus/wiki/jquery.b.containerPlus-2.x
 
 h2. "jquery.mb.containerPlus 3.x":https://github.com/pupunzi/jquery.mb.containerPlus/wiki/jquery.mb.containerPlus-3.x
