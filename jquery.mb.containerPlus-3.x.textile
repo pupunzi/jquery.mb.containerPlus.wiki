@@ -71,3 +71,5 @@ The custom attributes can belong to behavior defined as methods or they can desc
 h2. Add new methods:
 
 You can easily add new behavior by adding new behavior to the component using the <b>$.containerize.addMethod(name, fn)</b> method.
+
+h2. to be continued...
