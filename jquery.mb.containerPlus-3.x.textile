@@ -1,5 +1,3 @@
-h2. Soon documentation
-
 !http://dl.dropbox.com/u/1976976/gitHub//mb.containerPlus3.jpg(mb.containerPlus)!
 
 h3. go to "Demo page":http://pupunzi.com/mb.components/mb.containerPlus/demo/demo.html
