@@ -73,7 +73,56 @@ h2. Add new methods:
 You can easily implement new behaviors or properties for the container using the <b>$.containerize.addMethod(name, fn){}</b> method. Adding new methods they will be available for any container and can be applied:
 
 # Directly once the container is initialized: add a custom attribute <b>data-[name_of_new_method]</b> to the desired container.
-# Invoking the method whenever is needed: passing the name_of_new_method as string parameter of the initialize function: $("#ID_of_the_container").containerize("name_of_new_method",[params]).
+# Invoking the method whenever is needed: passing the name_of_new_method as string parameter of the initialize function: <b>$("#ID_of_the_container").containerize("name_of_new_method",[params])</b>.
+
+h3. $.containerize.addMethod(name, fn)
+
+Lets make an example on how to use it:
+
+<i>I want to add a method that let me change the content of the container dynamically via AJAX; here is how to write the new method:</i>
+
+<pre><code>
+$.containerize.addMethod("changecontent", function(ajaxURL, data){
+	$.cMethods.changecontent = {name: "changecontent", author:"pupunzi", type:"plug-in", version:"1.0"};
+	var el = this;
+	var contentPlaceHolder = el.content;
+	
+//	if data is a string convert it to object
+	data = data!=null && typeof data == "string" ? eval("("+data+")") : data;
+
+	var request = $.ajax({
+		url     : ajaxURL,
+		type    : "GET",
+		data    : data,
+		cache   : false,
+		dataType: "html"
+	});
+	request.done(function (resp) {
+		contentPlaceHolder.html(resp);
+	});
+	request.fail(function (jqXHR, textStatus) {
+		contentPlaceHolder.html("error: "+textStatus);
+	});
+
+})
+</code></pre>
+
+<b>$.cMethods.changecontent</b>
+This will register the new method descriptor. You can have a list of registered method invoking "$.cMethods" in the browser console.
+
+Inside the method you can refer to the container DOM element with <b>this</b>.
+
+<b>var el = this;</b>
+<b>var contentPlaceHolder = el.content;</b>
+Each DOM element of the container is available as attribute of the element itself:
+
+* el.header = header;
+* el.containerTitle = title;
+* el.footer = footer;
+* el.content = content;
+* el.toolBar = toolBar;
+* el.buttonBar = buttonBar;
+ 
 
 h2. Events:
 
