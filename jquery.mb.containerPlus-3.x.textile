@@ -133,7 +133,7 @@ You can create your own button by extending the <b>$.containerize.defaultButtons
 <pre><code>
 var newBtns = {
    changecontent: {
-     idx:"close",
+     idx:"changecontent",
      label:"&#x2714;",
      className:"",
      action: function(container,btn){$(container).containerize("changecontent","/newContent.php",{id:01, temp:'simple'})}
@@ -167,7 +167,11 @@ h2. ToolBar
 
 The toolbar is the part of the container just above the title. This is used to add custom buttons displayed in textual modality to apply special behaviors or actions.
 
+As for the button bar you can add personalized buttons using the <b>$.containerize("addtotoolbar", btn, prepend)</b> method:
 
+<b>"addtotoolbar"</b>: the method used to add the button to the tool bar.
+<b>btn</b>: (object) the button descriptor.
+<b>prepend</b>: (boolean) if the button should placed at the beginning or at the end.
 
 h2. Events:
 
