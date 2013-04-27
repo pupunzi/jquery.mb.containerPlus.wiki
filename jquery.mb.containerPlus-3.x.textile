@@ -131,7 +131,7 @@ h3. Create and add new buttons
 You can create your own button by extending the <b>$.containerize.defaultButtons</b> object before the initialize function as follow:
 
 <pre><code>
-var newBtns = {changecontent: $("<button/>").addClass("mbc_button").html("&#57412;").click(function(e){
+var newBtns = {changecontent: $("<button/>").addClass("mbc_button").html("&#xe044;").click(function(e){
 				var el = $(this).parents(".mbc_container");
 				el.containerize("changecontent");
 				e.stopPropagation();
@@ -145,7 +145,11 @@ Now you can set changecontent as one of the <b>data-buttons</b> value on the nee
 <code>data-buttons = "changecontent, close";</code>
 
 If you need to add buttons after the container initialization you can then use the <b>$.containerize("addtobuttonbar", btn)</b> method:
-This will add a new button as last of the list.
+
+<code>$.containerize("addtobuttonbar", newBtns.changecontent)</code>
+This will add the new "changecontent" button as last of the list.
+
+To find out which symbol and which code you can use please see the <b>iconic_fill_demo.html</b> file you can find in css/font/ folder. There you'll be able to see all the symbols in the iconic set ad get the Hex code for it. To render the chosen symbol in the HTML this is the syntax: &#x[char code]; if for example I want to add the symbol that has e044 as Hex code I have to write: "&#x<b>e044</b>;".
 
 
 h2. Events:
