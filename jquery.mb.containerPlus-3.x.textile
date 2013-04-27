@@ -80,16 +80,14 @@ h3. $.containerize.addMethod(name, fn)
 Lets make an example on how to use it:
 
 <i>I want to add a method that let me change the content of the container dynamically via AJAX; here is how to write the new method:</i>
-
+The name of this new method is: <b>changecontent</b>
 <pre><code>
 $.containerize.addMethod("changecontent", function(ajaxURL, data){
 	$.cMethods.changecontent = {name: "changecontent", author:"pupunzi", type:"plug-in", version:"1.0"};
 	var el = this;
 	var contentPlaceHolder = el.content;
-	
 //	if data is a string convert it to object
-	data = data!=null && typeof data == "string" ? eval("("+data+")") : data;
-
+        data = data!=null && typeof data == "string" ? eval("("+data+")") : data;
 	var request = $.ajax({
 		url     : ajaxURL,
 		type    : "GET",
@@ -101,7 +99,7 @@ $.containerize.addMethod("changecontent", function(ajaxURL, data){
 		contentPlaceHolder.html(resp);
 	});
 	request.fail(function (jqXHR, textStatus) {
-		contentPlaceHolder.html("error: "+textStatus);
+		contentPlaceHolder.html("error: " + textStatus);
 	});
 
 })
@@ -116,12 +114,12 @@ Inside the method you can refer to the container DOM element with <b>this</b>.
 <b>var contentPlaceHolder = el.content;</b>
 Each DOM element of the container is available as attribute of the container itself:
 
-* el.header = header;
-* el.containerTitle = title;
-* el.footer = footer;
-* el.content = content;
-* el.toolBar = toolBar;
-* el.buttonBar = buttonBar;
+* <b>el.header</b> = header;
+* <b>el.containerTitle</b> = title;
+* <b>el.footer</b> = footer;
+* <b>el.content</b> = content;
+* <b>el.toolBar</b> = toolBar;
+* <b>el.buttonBar</b> = buttonBar;
 
 h2. Events:
 
@@ -141,8 +139,7 @@ here is the list of available events:
 * collapsed
 
 You can add behaviors on all of that events for each container as follow:
-
-<b>$([the_container_ID]).on("[one_of_the_above_event]", function(){ //your code here });</b>
+<b>$([the_container_ID]).on("[one_of_the_above_events]", function(){ //your code here });</b>
 
 
 h2. to be continued...
