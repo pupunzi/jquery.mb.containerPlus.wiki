@@ -58,7 +58,7 @@ The custom attributes can belong to behavior defined as methods or they can desc
 * <b>data-skin</b>: (string) the name of the skin for this container (available: black); if not set it get the default white skin.
 * <b>data-drag</b>: (boolean) define if the container is draggable or not.
 * <b>data-resize</b>: (boolean) define if the container is resizable or not.
-* <b>data-dock</b>: (string) the ID of the dock for this container.
+* <b>data-dock</b>: (string) the ID of the dock for this container; if no dock ID has been specified the container will iconize on the left side of the window.
 * <b>data-collapse</b>: (boolean) define if the container is collapsable or not.
 * <b>data-close</b>: (boolean) define if the container is closed or not (the container will be drawn but not shown).
 * <b>data-containment</b>: (string) the DOM element that constrain the container.
