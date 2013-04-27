@@ -142,7 +142,7 @@ here is the list of available events:
 
 You can add behaviors on all of that events for each container as follow:
 
-$([the_container_ID]).on("[one_of_the_above_event]", function(){ //your code here });
+<b>$([the_container_ID]).on("[one_of_the_above_event]", function(){ //your code here });</b>
 
 
 h2. to be continued...
