@@ -49,8 +49,7 @@ Those are the general attribute for all the containers you are initializing with
 
 h2. Configure each container:
 
-You can configure each container by adding <b>custom attributes</b> to the HTML constructor.
-The custom attributes can belong to behavior defined as methods or they can describe a property of the container. 
+You can configure each container by adding <b>custom attributes</b> to the HTML constructor. This will apply the corresponding defined method to the container.
 
 <b>Built in custom attributes:</b>
 
@@ -71,9 +70,10 @@ The custom attributes can belong to behavior defined as methods or they can desc
 
 h2. Add new methods:
 
-You can easily implement new behavior or property for the container using the <b>$.containerize.addMethod(name, fn){}</b> method.
+You can easily implement new behaviors or properties for the container using the <b>$.containerize.addMethod(name, fn){}</b> method. Adding new methods they will be available for any container and can be applied:
 
-
+# Directly once the container is initialized: add a custom attribute <b>data-[name_of_new_method]</b> to the desired container.
+# Invoking the method whenever is needed: passing the name_of_new_method as string parameter of the initialize function: $("#ID_of_the_container").containerize("name_of_new_method",[params]).
 
 h2. Events:
 
