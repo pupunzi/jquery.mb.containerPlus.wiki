@@ -59,8 +59,9 @@ The custom attributes can belong to behavior defined as methods or they can desc
 * <b>data-drag</b>: (boolean) define if the container is draggable or not.
 * <b>data-resize</b>: (boolean) define if the container is resizable or not.
 * <b>data-dock</b>: (string) the ID of the dock for this container; if no dock ID has been specified the container will iconize on the left side of the window.
-* <b>data-collapse</b>: (boolean) define if the container is collapsable or not.
-* <b>data-close</b>: (boolean) define if the container is closed or not (the container will be drawn but not shown).
+* <b>data-collapsible</b>: (boolean) define if the container is collapsable or not.
+* <b>data-collapse</b>: (boolean) define if the container is collapsed or not on initialization.
+* <b>data-close</b>: (boolean) define if the container is closed or not on initialization.
 * <b>data-containment</b>: (string) the DOM element that constrain the container.
 * <b>data-modal</b>: (boolean) define if the container is modal or not.
 * <b>data-buttons</b>: (string) a comma separated list of buttons name (available: fullscreen,dock,close).
@@ -70,7 +71,8 @@ The custom attributes can belong to behavior defined as methods or they can desc
 
 h2. Add new methods:
 
-You can easily add new behavior by adding new behavior to the component using the <b>$.containerize.addMethod(name, fn)</b> method.
+You can easily implement new behavior or property for the container using the <b>$.containerize.addMethod(name, fn){}</b> method.
+
 
 
 h2. Events:
