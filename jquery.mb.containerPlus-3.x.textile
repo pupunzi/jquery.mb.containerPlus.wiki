@@ -72,15 +72,14 @@ h2. Available Methods
 
 Here is a list of the available methods:
 
-* alwaisontop
-* centeronwindow
-* open, <i>params: animate, bringToFront</i>
-* close, <i>params: animate</i>
-* collapse
-* fullScreen
-* iconize
-* skin, <i>params: skin (string) the className of the skin</i>
-* windowResize
+* <b>open</b> - <i>params: animate, bringToFront</i>: Open a previously closed container.
+* <b>close</b> - <i>params: animate</i>: Close a container.
+* <b>alwaisontop</b>: Make the container always on top of the others.
+* <b>centeronwindow</b>: Center the container on window.
+* <b>collapse</b>: Collapse or restore the container.
+* <b>fullScreen</b>: Expand the container to fill all the screen.
+* <b>iconize</b>: Reduce the container to an icon (or textual) on the "dock" element if specified or on the left of the screen.
+* <b>skin</b> - <i>params: skin (string) the className of the skin</i> Set a new skin for the container.
 
 You can use them as follow:
 <code>$([container_ID]).containerize("[method_name]", [params])</code>
