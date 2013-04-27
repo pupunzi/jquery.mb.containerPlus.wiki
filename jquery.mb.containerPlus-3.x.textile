@@ -118,8 +118,35 @@ Each DOM element of the container is available as attribute of the container its
 * <b>el.containerTitle</b> = title;
 * <b>el.footer</b> = footer;
 * <b>el.content</b> = content;
-* <b>el.toolBar</b> = toolBar;
 * <b>el.buttonBar</b> = buttonBar;
+* <b>el.toolBar</b> = toolBar;
+
+h2. buttonBar
+
+The button bar is the part of the container that contains functional buttons like <b>fullscreen</b>, <b>dock</b> and <b>close</b>. 
+The buttons display is obtained using the ""iconic"":https://github.com/somerandomdude/Iconic font set.
+
+h3. Create and add new buttons
+
+You can create your own button by extending the <b>$.containerize.defaultButtons</b> object before the initialize function as follow:
+
+<pre><code>
+var newBtns = {changecontent: $("<button/>").addClass("mbc_button").html("&#57412;").click(function(e){
+				var el = $(this).parents(".mbc_container");
+				el.containerize("changecontent");
+				e.stopPropagation();
+				e.preventDefault();
+			})
+}
+$.extend($.containerize.defaultButtons, newBtns);
+</code></pre>
+
+Now you can set changecontent as one of the <b>data-buttons</b> value on the needed containers:
+<code>data-buttons = "changecontent, close";</code>
+
+If you need to add buttons after the container initialization you can then use the <b>$.containerize("addtobuttonbar", btn)</b> method:
+This will add a new button as last of the list.
+
 
 h2. Events:
 
