@@ -68,6 +68,23 @@ You can configure each container by adding <b>custom attributes</b> to the HTML 
 * <b>data-draggrid</b>: (numbers) it accepts two value separated by comma for the x and y grid (ex: 100,100) for dragging.
 * <b>data-resizegrid</b>: (numbers) it accepts two value separated by comma for the x and y grid (ex: 100,100) for resizing.
 
+h2. Available Methods
+
+Here is a list of the available methods:
+
+* alwaisontop
+* centeronwindow
+* open, <i>params: animate, bringToFront</i>
+* close, <i>params: animate</i>
+* collapse
+* fullScreen
+* iconize
+* skin, <i>params: skin (string) the className of the skin</i>
+* windowResize
+
+You can use them as follow:
+<code>$([container_ID]).containerize("[method_name]", [params])</code>
+
 h2. Add new methods:
 
 You can easily implement new behaviors or properties for the container using the <b>$.containerize.addMethod(name, fn){}</b> method. Adding new methods they will be available for any container and can be applied:
@@ -114,12 +131,13 @@ Inside the method you can refer to the container DOM element with <b>this</b>.
 <b>var contentPlaceHolder = el.content;</b>
 Each DOM element of the container is available as attribute of the container itself:
 
-* <b>el.header</b> = header;
-* <b>el.containerTitle</b> = title;
-* <b>el.footer</b> = footer;
-* <b>el.content</b> = content;
-* <b>el.buttonBar</b> = buttonBar;
-* <b>el.toolBar</b> = toolBar;
+* <b>el.$</b>: the jQuery proxy of the container;
+* <b>el.header</b>: the header;
+* <b>el.containerTitle</b>: the title;
+* <b>el.footer</b>: the footer;
+* <b>el.content</b>: the content;
+* <b>el.buttonBar</b>: the buttonBar;
+* <b>el.toolBar</b>: the toolBar;
 
 h2. ButtonBar
 
@@ -192,6 +210,3 @@ here is the list of available events:
 
 You can add behaviors on all of that events for each container as follow:
 <b>$([the_container_ID]).on("[one_of_the_above_events]", function(){ //your code here });</b>
-
-
-h2. to be continued...
