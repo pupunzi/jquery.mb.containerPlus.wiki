@@ -114,7 +114,7 @@ Inside the method you can refer to the container DOM element with <b>this</b>.
 
 <b>var el = this;</b>
 <b>var contentPlaceHolder = el.content;</b>
-Each DOM element of the container is available as attribute of the element itself:
+Each DOM element of the container is available as attribute of the container itself:
 
 * el.header = header;
 * el.containerTitle = title;
@@ -122,7 +122,6 @@ Each DOM element of the container is available as attribute of the element itsel
 * el.content = content;
 * el.toolBar = toolBar;
 * el.buttonBar = buttonBar;
- 
 
 h2. Events:
 
