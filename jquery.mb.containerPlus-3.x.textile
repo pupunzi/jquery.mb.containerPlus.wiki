@@ -121,35 +121,52 @@ Each DOM element of the container is available as attribute of the container its
 * <b>el.buttonBar</b> = buttonBar;
 * <b>el.toolBar</b> = toolBar;
 
-h2. buttonBar
+h2. ButtonBar
 
 The button bar is the part of the container that contains functional buttons like <b>fullscreen</b>, <b>dock</b> and <b>close</b>. 
-The buttons display is obtained using the ""iconic"":https://github.com/somerandomdude/Iconic font set.
+The buttons display is obtained using the <b>""iconic"":https://github.com/somerandomdude/Iconic</b> font set.
 
 h3. Create and add new buttons
 
 You can create your own button by extending the <b>$.containerize.defaultButtons</b> object before the initialize function as follow:
 
 <pre><code>
-var newBtns = {changecontent: $("<button/>").addClass("mbc_button").html("&#xe044;").click(function(e){
-				var el = $(this).parents(".mbc_container");
-				el.containerize("changecontent");
-				e.stopPropagation();
-				e.preventDefault();
-			})
+var newBtns = {
+   changecontent: {
+     idx:"close",
+     label:"&#x2714;",
+     className:"",
+     action: function(container,btn){$(container).containerize("changecontent","/newContent.php",{id:01, temp:'simple'})}
+  }
 }
 $.extend($.containerize.defaultButtons, newBtns);
 </code></pre>
 
+* <b>idx</b>: (string) the unique ID to discriminate the button.
+* <b>label</b>: (string) the label for the button.
+* <b>className</b>: (string) the additional className for the button.
+* <b>action</b>: (function) the function that will be applied on the button click event.
+
 Now you can set changecontent as one of the <b>data-buttons</b> value on the needed containers:
 <code>data-buttons = "changecontent, close";</code>
 
-If you need to add buttons after the container initialization you can then use the <b>$.containerize("addtobuttonbar", btn)</b> method:
+If you need to add buttons after the container initialization you can then use the <b>$.containerize("addtobuttonbar", btn, prepend)</b> method:
 
-<code>$.containerize("addtobuttonbar", newBtns.changecontent)</code>
+<b>"addtobuttonbar"</b>: the method used to add the button to the button bar.
+<b>btn</b>: (object) the button descriptor.
+<b>prepend</b>: (boolean) if the button should placed at the beginning or at the end.
+
+Example:
+<code>$.containerize("addtobuttonbar", newBtns.changecontent, true);</code>
 This will add the new "changecontent" button as last of the list.
 
-To find out which symbol and which code you can use please see the <b>iconic_fill_demo.html</b> file you can find in css/font/ folder. There you'll be able to see all the symbols in the iconic set ad get the Hex code for it. To render the chosen symbol in the HTML this is the syntax: &#x[char code]; if for example I want to add the symbol that has e044 as Hex code I have to write: "&#x<b>e044</b>;".
+To find out which symbol and which code you can use please see the <b>iconic_fill_demo.html</b> file you can find in css/font/ folder. There you'll be able to see all the symbols in the iconic set ad get the Hex code for it. 
+To render the chosen symbol in the HTML code this is the correct syntax:"&#x[char code];". If, for example, I want to add the symbol that has <b>e044</b> as Hexadecimal code I have to write: "&#x<b>e044</b>;".
+
+h2. ToolBar
+
+The toolbar is the part of the container just above the title. This is used to add custom buttons displayed in textual modality to apply special behaviors or actions.
+
 
 
 h2. Events:
