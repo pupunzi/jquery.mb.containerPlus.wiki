@@ -86,7 +86,7 @@ You can use them as follow:
 
 h2. Add new methods:
 
-You can easily implement new behaviors or properties for the container using the <b>$.containerize.addMethod(name, fn){}</b> method. Adding new methods they will be available for any container and can be applied:
+You can easily implement new behaviors or properties for the container using the <b>$.containerize.addMethod(name, fn)</b> method. Adding new methods they will be available for any container and can be applied:
 
 # Directly once the container is initialized: add a custom attribute <b>data-[name_of_new_method]</b> to the desired container.
 # Invoking the method whenever is needed: passing the name_of_new_method as string parameter of the initialize function: <b>$("#ID_of_the_container").containerize("name_of_new_method",[params])</b>.
