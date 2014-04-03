@@ -67,6 +67,7 @@ You can configure each container by adding <b>custom attributes</b> to the HTML 
 * <b>data-rememberme</b>: (boolean) define if the container state should be stored with cookies or not.
 * <b>data-draggrid</b>: (numbers) it accepts two value separated by comma for the x and y grid (ex: 100,100) for dragging.
 * <b>data-resizegrid</b>: (numbers) it accepts two value separated by comma for the x and y grid (ex: 100,100) for resizing.
+* <b>data-autoresize</b>: (boolean) define if the container should resize when its content changes.
 
 h2. Available Methods
 
