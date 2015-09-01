@@ -18,7 +18,7 @@ h2. JS call:
 h2. HTML constructor:
 
 <pre><code>
-<div id="cont1" class="container" style=" top:130px; left: 300px; height: auto" data-icon="css/icons/browser.png" data-drag= data-resize=true  data-dock="dock" data-collapse=true data-close=true data-containment="document" data-modal=true data-buttons="fullscreen,close">
+<div id="cont1" class="container" style=" top:130px; left: 300px; height: auto" data-icon="css/icons/browser.png" data-drag=true data-resize=true  data-dock="dock" data-collapse=true data-close=true data-containment="document" data-modal=true data-buttons="fullscreen,close">
         <h2>[title]</h2>
         <p>[content]</p>
     </div>
